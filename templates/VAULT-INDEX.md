@@ -11,10 +11,18 @@ The short orientation layer for this vault. Read this at the start of a session,
 
 [A concise profile: how I work, what I value, and how I want AI to help.]
 
+## Where this vault lives
+
+- Location: `[VAULT PATH]`
+- To open it: [HOW TO OPEN IT]
+- People start with [[START HERE]].
+- If the vault moves, update the location here, in [[START HERE]] and [[My Tools and Accounts]], in `AGENTS.md` and `CLAUDE.md`, and in each tool's AI Memory Vault block.
+
 ## Active areas
 
 - [[Active Priorities]] — the cross-project view of what matters now.
 - [[Agent Tasks]] — work passed between AI tools.
+- [[My Tools and Accounts]] — which apps, accounts, and calendars to use.
 - [[Projects]] — repository and project map.
 - [[People]] — the people whose context matters.
 

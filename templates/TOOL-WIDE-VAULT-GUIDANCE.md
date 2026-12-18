@@ -16,4 +16,9 @@ Rules that cannot lapse:
 - Keep the vault index short and curated; link to detail instead of expanding it into an encyclopedia.
 - Name source files for important claims and decisions.
 - Never silently delete, publish, send, or expose vault material.
+- When you save, move, or change a file, tell me its name and folder.
+- Save my work in the vault, not in a temporary or preview location.
+- Never put passwords, Social Security numbers, or bank or card numbers in the vault.
+- Keep big media files (video, audio) outside the vault; link to them from a note.
+- Use plain words. Offer to make changes instead of asking me to edit files.
 <!-- AI-MEMORY-VAULT:END -->
