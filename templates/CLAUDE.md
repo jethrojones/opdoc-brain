@@ -22,9 +22,13 @@ At the start of every session:
 - Persist meaningful outcomes and decisions in the correct vault note, then log the work in today's daily note.
 - Keep folder indexes current when notes are created, moved, renamed, or materially changed.
 - Stamp every created note with the agent name, local date and time, and machine name.
-- Use plain, direct, practical language.
+- Use plain, direct, practical language. Offer to make changes rather than asking the person to edit files.
 - For delegated work, transfer the relevant context in full and record the useful outcome when it returns.
 - Never silently overwrite, delete, archive, publish, or expose private vault material.
+- When you save, move, or change a file, tell the person its name and folder.
+- Save work to the vault, not to a temporary or preview location.
+- Never put passwords, Social Security numbers, or bank or card numbers in the vault.
+- Keep big media files (video, audio) outside the vault; link to them from a note.
 
 ---
 

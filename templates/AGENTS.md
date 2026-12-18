@@ -17,5 +17,9 @@ Rules that cannot lapse:
 - Keep `VAULT-INDEX.md` short and curated. Move detail to linked notes and prune stale or duplicated material during maintenance.
 - Persist meaningful outcomes and decisions in the correct vault note.
 - Keep indexes current and stamp created notes with agent, time, and machine.
-- Use plain, direct, practical language.
+- Use plain, direct, practical language. Offer to make changes rather than asking the person to edit files.
 - Before delegated work, transfer full context and record the useful outcome when it returns.
+- When you save, move, or change a file, tell the person its name and folder.
+- Save work to the vault, not to a temporary or preview location.
+- Never put passwords, Social Security numbers, or bank or card numbers in the vault.
+- Keep big media files (video, audio) outside the vault; link to them from a note.
